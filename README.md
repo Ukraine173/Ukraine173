@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello, I'm Ukraine173 🏔️
 
-<!--
-**Ukraine173/Ukraine173** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Optimizing for simplicity
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a CS student. Hello, world. Based in Monterrey.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves game dev. Will happily debate editor themes.
+
+**What do you work with?**
+PHP, TypeScript & Next.js, C++, Java, Go.
+
+**What are you working on right now?**
+Learning Julia and Rust; Around Monterrey.
+
+**Which languages do you speak?**
+Learning French & Polish.
